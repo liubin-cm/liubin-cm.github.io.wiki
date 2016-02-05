@@ -5,7 +5,7 @@
 `git clone https://github.com/liubin-cm/liubin-cm.github.io`
 
 # install dependencies
-`cd liubin-cm.github.io  
+`cd liubin-cm.github.io
 npm install`
 
 # install hexo-admin
